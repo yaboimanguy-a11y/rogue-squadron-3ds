@@ -1,3 +1,17 @@
+---
+
+### ☕ Support My Work
+
+If you enjoy my projects, find them useful, or simply want to support what I do, consider buying me a coffee!
+
+Every little bit helps me continue developing, improving, and sharing more projects with the community. It's greatly appreciated!
+
+<a href="https://ko-fi.com/braden3ds" target="_blank">
+  <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Buy Me a Coffee at Ko-fi" />
+</a>
+
+
+
 > **New Nintendo 3DS port (v0.1):** this fork adds a port to the **New 3DS / New 3DS XL / New 2DS XL only**. The release holds only the port; a one-time setup on your computer makes the game code from your own ROM. No game files are included. See [port3ds/README.md](port3ds/README.md).
 
 <div align="center">
